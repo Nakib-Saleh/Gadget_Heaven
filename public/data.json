@@ -1,0 +1,342 @@
+[
+    {
+      "product_id": "P002",
+      "product_title": "Samsung Galaxy S24 Ultra",
+      "product_image": "https://img.freepik.com/premium-vector/samsung-galaxy-s23-ultra-official-presentation-new-flagship-new-generation-smartphone-phone-with-builtin-stylus-black-color-original-wallpaper-screen-editorial_661108-12662.jpg?w=740",
+      "category": "Smartphones",
+      "price": 1399,
+      "description": "The ultimate Android flagship with cutting-edge features.",
+      "specification": [
+        "6.8-inch Dynamic AMOLED 2X Display",
+        "Snapdragon 8 Gen 3 Processor",
+        "200MP Quad Camera System",
+        "S Pen Integration",
+        "Up to 1TB Storage"
+      ],
+      "availability": true,
+      "rating": 3
+    },
+    {
+      "product_id": "L002",
+      "product_title": "MacBook Pro 16-inch (M3 Max)",
+      "product_image": "https://img.freepik.com/free-photo/side-view-laptop-black-wall_140725-12818.jpg?t=st=1738568655~exp=1738572255~hmac=9b68c727c3232affa462f76ae8fbca20216db1326772541989175d20c127f2e6&w=900",
+      "category": "Laptops",
+      "price": 3499,
+      "description": "Unmatched performance for professionals and creatives.",
+      "specification": [
+        "16.2-inch Liquid Retina XDR Display",
+        "Apple M3 Max Chip",
+        "64GB Unified Memory",
+        "2TB SSD Storage",
+        "Up to 22 hours battery life"
+      ],
+      "availability": true,
+      "rating": 4.9
+    },
+    {
+      "product_id": "A002",
+      "product_title": "Sony WH-1000XM5",
+      "product_image": "https://img.freepik.com/free-vector/earphones-wireless-electronic-device-set_529539-122.jpg?ga=GA1.1.1406426244.1726481422&semt=ais_hybrid",
+      "category": "Headphones",
+      "price": 399,
+      "description": "Industry-leading noise cancellation with premium sound quality.",
+      "specification": [
+        "Adaptive Noise Cancellation",
+        "30-hour battery life",
+        "Touch Sensor Controls",
+        "Hi-Res Audio Support",
+        "Multi-Device Pairing"
+      ],
+      "availability": true,
+      "rating": 4.8
+    },
+    {
+      "product_id": "S002",
+      "product_title": "Apple Watch Ultra 2",
+      "product_image": "https://img.freepik.com/free-vector/modern-watch_23-2147517339.jpg?t=st=1738568925~exp=1738572525~hmac=f641cf6f578392fc697388f9e3443c7ad3257ad1043cec78d01928f37397a590&w=900",
+      "category": "Smartwatches",
+      "price": 799,
+      "description": "The ultimate smartwatch for extreme adventures.",
+      "specification": [
+        "49mm Titanium Case",
+        "Dual-Frequency GPS",
+        "100m Water Resistance",
+        "Up to 60 hours battery life",
+        "Advanced Health Monitoring"
+      ],
+      "availability": true,
+      "rating": 4.9
+    },
+    {
+      "product_id": "G002",
+      "product_title": "Xbox Series X",
+      "product_image": "https://img.freepik.com/premium-photo/white-black-console-games-with-controllers-white-background_264404-712.jpg?w=900",
+      "category": "Gaming Consoles",
+      "price": 499,
+      "description": "Next-gen gaming with 4K resolution and fast loading.",
+      "specification": [
+        "Custom AMD Zen 2 CPU",
+        "16GB GDDR6 RAM",
+        "1TB NVMe SSD",
+        "4K UHD Blu-ray Drive",
+        "Backward Compatibility"
+      ],
+      "availability": true,
+      "rating": 4.8
+    },
+    {
+      "product_id": "T002",
+      "product_title": "Samsung Galaxy Tab S9 Ultra",
+      "product_image": "https://img.freepik.com/free-vector/digital-device-mockup_53876-89922.jpg?t=st=1738569120~exp=1738572720~hmac=ac8cfb80d7aca28f87843b81622e56cecb836e31022e4e215f34e771c4c82cd9&w=900",
+      "category": "Tablets",
+      "price": 1199,
+      "description": "A premium Android tablet for productivity and entertainment.",
+      "specification": [
+        "14.6-inch Super AMOLED Display",
+        "Snapdragon 8 Gen 2 Processor",
+        "12GB RAM, 512GB Storage",
+        "S Pen Included",
+        "5G Connectivity"
+      ],
+      "availability": true,
+      "rating": 4.7
+    },
+    {
+      "product_id": "H002",
+      "product_title": "Sennheiser Momentum 4 Wireless",
+      "product_image": "https://img.freepik.com/premium-photo/headphone-positioned-colored-sheets-glittery-papers_309761-19.jpg?w=900",
+      "category": "Headphones",
+      "price": 349,
+      "description": "Premium sound quality with adaptive noise cancellation.",
+      "specification": [
+        "42mm Transducer System",
+        "60-hour battery life",
+        "Bluetooth 5.2",
+        "Smart Pause & Auto On/Off",
+        "Customizable Sound via App"
+      ],
+      "availability": true,
+      "rating": 4.7
+    },
+    {
+      "product_id": "M002",
+      "product_title": "Razer Basilisk V3",
+      "product_image": "https://img.freepik.com/premium-photo/top-view-wireless-mouse-with-white-background_536182-19.jpg?w=900",
+      "category": "Accessories",
+      "price": 69,
+      "description": "A high-performance gaming mouse with customizable features.",
+      "specification": [
+        "11 Programmable Buttons",
+        "Razer Optical Mouse Switches",
+        "RGB Chroma Lighting",
+        "Ergonomic Design",
+        "Up to 26,000 DPI"
+      ],
+      "availability": true,
+      "rating": 4.8
+    },
+    {
+      "product_id": "P003",
+      "product_title": "Google Pixel 8 Pro",
+      "product_image": "https://img.freepik.com/free-psd/google-pixel-7-pro-mockup_1332-60682.jpg?t=st=1738569310~exp=1738572910~hmac=35c4a1c989e0c498bc0f6b3e18e986ad6560980ccde27476d8117c1015cf26c0&w=900",
+      "category": "Smartphones",
+      "price": 999,
+      "description": "The best of Google with advanced AI features.",
+      "specification": [
+        "6.7-inch OLED Display",
+        "Google Tensor G3 Processor",
+        "Triple Camera System (50MP Main)",
+        "Face Unlock & Fingerprint Sensor",
+        "Up to 1TB Storage"
+      ],
+      "availability": true,
+      "rating": 4.7
+    },
+    {
+      "product_id": "L003",
+      "product_title": "HP Spectre x360 16",
+      "product_image": "https://img.freepik.com/premium-photo/laptop-mockup-3d_1314854-11540.jpg?w=900",
+      "category": "Laptops",
+      "price": 1799,
+      "description": "A versatile 2-in-1 laptop with stunning design and performance.",
+      "specification": [
+        "16-inch 4K OLED Touchscreen",
+        "Intel Core i7 13th Gen",
+        "16GB RAM, 1TB SSD",
+        "360-degree Hinge",
+        "Thunderbolt 4 Ports"
+      ],
+      "availability": true,
+      "rating": 4.6
+    },
+    {
+      "product_id": "A003",
+      "product_title": "Jabra Elite 85t",
+      "product_image": "https://img.freepik.com/premium-photo/wireless-acoustic-headphones-white-background-isolation_185667-16744.jpg?w=826",
+      "category": "Accessories",
+      "price": 229,
+      "description": "Premium earbuds with adjustable noise cancellation.",
+      "specification": [
+        "12mm Speakers",
+        "Up to 25 hours battery life",
+        "Qi Wireless Charging",
+        "IPX4 Water Resistance",
+        "Customizable Sound via App"
+      ],
+      "availability": true,
+      "rating": 4.6
+    },
+    {
+      "product_id": "S003",
+      "product_title": "Garmin Fenix 7X Pro",
+      "product_image": "https://img.freepik.com/free-vector/smart-watch-realistic-image-black_1284-11873.jpg?t=st=1738569464~exp=1738573064~hmac=e6afd8c9e0792d37fa15f452e711ca0856559058dfe6892111e792bfbb9658ad&w=900",
+      "category": "Smartwatches",
+      "price": 899,
+      "description": "A rugged smartwatch for outdoor enthusiasts.",
+      "specification": [
+        "1.4-inch Solar Charging Display",
+        "Multi-Band GPS",
+        "Up to 37 days battery life",
+        "Advanced Health Metrics",
+        "Topographic Maps"
+      ],
+      "availability": true,
+      "rating": 4.8
+    },
+    {
+      "product_id": "G003",
+      "product_title": "Nintendo Switch OLED",
+      "product_image": "https://img.freepik.com/premium-photo/modern-products-hand_1318039-5019.jpg?w=900",
+      "category": "Gaming Consoles",
+      "price": 349,
+      "description": "Enhanced gaming experience with a vibrant OLED screen.",
+      "specification": [
+        "7-inch OLED Display",
+        "64GB Internal Storage",
+        "Dockable & Portable Modes",
+        "Joy-Con Controllers",
+        "Up to 9 hours battery life"
+      ],
+      "availability": true,
+      "rating": 4.7
+    },
+    {
+      "product_id": "T003",
+      "product_title": "Microsoft Surface Pro 9",
+      "product_image": "https://img.freepik.com/premium-photo/windows-tablet-white-background_431161-39837.jpg?w=900",
+      "category": "Tablets",
+      "price": 1299,
+      "description": "A powerful 2-in-1 device for work and play.",
+      "specification": [
+        "13-inch PixelSense Display",
+        "Intel Core i7 12th Gen",
+        "16GB RAM, 512GB SSD",
+        "Detachable Keyboard",
+        "Up to 15.5 hours battery life"
+      ],
+      "availability": true,
+      "rating": 4.7
+    },
+    {
+      "product_id": "H003",
+      "product_title": "Apple AirPods Max",
+      "product_image": "https://img.freepik.com/premium-photo/apple-airpods-max-ear-headphones-space-gray-with-modern-cushion_410516-3456.jpg?w=900",
+      "category": "Headphones",
+      "price": 549,
+      "description": "Premium over-ear headphones with spatial audio.",
+      "specification": [
+        "Active Noise Cancellation",
+        "Up to 20 hours battery life",
+        "Apple H1 Chip",
+        "Spatial Audio with Dynamic Head Tracking",
+        "Aluminum Design"
+      ],
+      "availability": true,
+      "rating": 4.8
+    },
+    {
+      "product_id": "M003",
+      "product_title": "Corsair K100 RGB",
+      "product_image": "https://img.freepik.com/free-photo/view-illuminated-neon-gaming-keyboard-setup-controller_23-2149529368.jpg?t=st=1738570273~exp=1738573873~hmac=2248af985b71504c033b380257443cc598fe8fa4a15a56715f77153ed7f06830&w=900",
+      "category": "Accessories",
+      "price": 199,
+      "description": "A high-performance mechanical keyboard for gamers.",
+      "specification": [
+        "Cherry MX Speed RGB Switches",
+        "Per-Key RGB Lighting",
+        "Aluminum Frame",
+        "Programmable Macro Keys",
+        "USB Passthrough"
+      ],
+      "availability": true,
+      "rating": 4.8
+    },
+    {
+      "product_id": "P004",
+      "product_title": "OnePlus 12",
+      "product_image": "https://img.freepik.com/premium-photo/elegant-mobile-mockup-highend-ui-ux-designs_483861-156391.jpg?w=900",
+      "category": "Smartphones",
+      "price": 899,
+      "description": "Flagship performance with a sleek design.",
+      "specification": [
+        "6.7-inch AMOLED Display",
+        "Snapdragon 8 Gen 2 Processor",
+        "Triple Camera System (50MP Main)",
+        "Warp Charge 65T",
+        "Up to 512GB Storage"
+      ],
+      "availability": true,
+      "rating": 4.7
+    },
+    {
+      "product_id": "L004",
+      "product_title": "Lenovo ThinkPad X1 Carbon Gen 10",
+      "product_image": "https://img.freepik.com/premium-photo/stylish-laptop-computer-home-office-desk-setup_771335-68180.jpg?w=900",
+      "category": "Laptops",
+      "price": 1999,
+      "description": "A lightweight business laptop with top-tier performance.",
+      "specification": [
+        "14-inch 4K Display",
+        "Intel Core i7 13th Gen",
+        "16GB RAM, 1TB SSD",
+        "Thunderbolt 4 Ports",
+        "Up to 18 hours battery life"
+      ],
+      "availability": true,
+      "rating": 4.7
+    },
+    {
+      "product_id": "A004",
+      "product_title": "Anker Soundcore Liberty 4",
+      "product_image": "https://img.freepik.com/premium-psd/wireless-earbuds-with-charging-case_1249303-17908.jpg?w=900",
+      "category": "Accessories",
+      "price": 129,
+      "description": "Affordable earbuds with great sound quality.",
+      "specification": [
+        "Hybrid Active Noise Cancellation",
+        "Up to 28 hours battery life",
+        "Bluetooth 5.3",
+        "IPX4 Water Resistance",
+        "Customizable EQ via App"
+      ],
+      "availability": true,
+      "rating": 4.5
+    },
+    {
+      "product_id": "S004",
+      "product_title": "Fitbit Sense 2",
+      "product_image": "https://img.freepik.com/free-vector/realistic-fitness-tracker-bracelet-illustration-collection_23-2148555261.jpg?t=st=1738570352~exp=1738573952~hmac=1e9ae01c29bee0ab47ee300be9b7b8db69ec3311b98565a9febbc64ed551f52c&w=900",
+      "category": "Smartwatches",
+      "price": 299,
+      "description": "A health-focused smartwatch with advanced sensors.",
+      "specification": [
+        "1.58-inch AMOLED Display",
+        "ECG & Stress Monitoring",
+        "Up to 6 days battery life",
+        "Built-in GPS",
+        "Water Resistance up to 50m"
+      ],
+      "availability": true,
+      "rating": 4.6
+    }
+  ] 
